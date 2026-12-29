@@ -1,0 +1,89 @@
+{
+  "version": 6,
+  "scaleMode": "realistic",
+  "title": "v6 Scale & Character Showcase",
+  "logline": "Visual validation of v6.0 redesigned characters, canonical world scale vs cars/doors/furniture, and emotion/environment animation.",
+  "aspect": "16:9",
+  "fps": 30,
+  "style": {
+    "characterStyle": "stylized-realistic",
+    "caption": { "size": 36, "y": 0.88, "stroke": 7 }
+  },
+  "cast": {
+    "aarav": {
+      "preset": "boy",
+      "style": "cinematic-youth",
+      "heightMeters": 1.42,
+      "skin": "#cf9464",
+      "iris": "#382214",
+      "hair": "sidepart",
+      "hairColor": "#1b120d",
+      "shirt": "#2563eb",
+      "shirtDesign": "hoodie",
+      "accent": "#e2e8f0",
+      "pants": "#1e293b"
+    },
+    "adult": {
+      "preset": "teacher",
+      "style": "realistic-adult",
+      "heightMeters": 1.72,
+      "skin": "#e6b88e",
+      "iris": "#465d46",
+      "hair": "sidepart",
+      "hairColor": "#332216"
+    },
+    "girl": {
+      "preset": "girl",
+      "style": "cinematic-youth",
+      "heightMeters": 1.40,
+      "skin": "#f0c8a4",
+      "iris": "#4f3524",
+      "hair": "pony",
+      "hairColor": "#4e2f1a"
+    }
+  },
+  "shots": [
+    {
+      "set": "living_room",
+      "mood": "warm-interior",
+      "emotion": "curious",
+      "lines": ["v6.0 *85mm Portrait* · Redesigned Face, Nose, Hair & Eyes"],
+      "cast": { "girl": { "spot": "center", "face": "front", "expr": "smile" } },
+      "camera": { "on": "girl", "shot": "close", "lens": "85mm", "from": "front", "move": "static" }
+    },
+    {
+      "set": "city",
+      "mood": "blue-hour",
+      "weather": "rain",
+      "emotion": "nervously",
+      "lines": ["*Scale Check:* Adult (1.72m) & Boy (1.42m) vs Sedan Car + Rain Reaction"],
+      "props": [{ "type": "car", "at": [-0.8, 0, 1.5], "yaw": 0, "color": "#c92e29" }],
+      "cast": {
+        "adult": { "at": [4.5, 0, 4.4], "face": "front", "emotion": "nervously" },
+        "aarav": { "at": [-4.4, 0, 4.4], "face": "front", "emotion": "scared", "hold": { "type": "umbrella", "arm": "R" } }
+      },
+      "camera": { "on": ["adult", "aarav"], "shot": "full", "angle": "eye", "from": "front", "lens": "35mm", "move": "static" }
+    },
+    {
+      "set": "classroom",
+      "setOpts": { "board": "v6.0 SCALE\nDOOR 2.2m", "realisticScale": true },
+      "mood": "pixar-day",
+      "emotion": "realizing",
+      "lines": ["*Classroom Scale:* Door 2.2m · Handle 1.0m · Wall Clock · Knee Water"],
+      "waterLevel": 0.85,
+      "cast": {
+        "aarav": { "at": [4.8, 0, -8.0], "face": "front", "emotion": "realizing", "lookAt": "clock" },
+        "adult": { "at": [0.5, 0, -7.4], "face": "front", "emotion": "relieved" }
+      },
+      "camera": { "raw": { "from": { "pos": [2.5, 2.4, -4.5], "look": [2.6, 1.9, -9.2], "fov": 64 }, "to": { "pos": [2.5, 2.4, -4.5], "look": [2.6, 1.9, -9.2], "fov": 64 } } }
+    },
+    {
+      "set": "living_room",
+      "mood": "warm-interior",
+      "emotion": "scared",
+      "lines": ["*Scared Expression* · Wide Pupils, Raised Inner Brows & Guarded Posture"],
+      "cast": { "aarav": { "spot": "center", "face": "front", "emotion": "scared", "expr": "scared" } },
+      "camera": { "on": "aarav", "shot": "close", "lens": "85mm", "from": "front", "move": "static" }
+    }
+  ]
+}

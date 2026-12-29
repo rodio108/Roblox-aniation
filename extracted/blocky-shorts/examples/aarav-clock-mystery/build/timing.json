@@ -1,0 +1,157 @@
+{
+  "source": "estimate",
+  "lines": [
+    {
+      "text": "एक क्लासरूम। एक बंद दरवाज़ा। और एक अजीब नियम।",
+      "taggedText": "[mysterious] एक क्लासरूम। एक बंद दरवाज़ा। *और एक अजीब नियम।*",
+      "emotionTags": [
+        "mysterious"
+      ],
+      "pauseTags": [],
+      "start": 0,
+      "end": 3.0
+    },
+    {
+      "text": "हर एक मिनट में पानी ऊपर चढ़ेगा।",
+      "taggedText": "[whispers] हर एक मिनट में पानी ऊपर चढ़ेगा।",
+      "emotionTags": [
+        "whispers"
+      ],
+      "pauseTags": [],
+      "start": 3.0,
+      "end": 5.4
+    },
+    {
+      "text": "आरव को लगा ये मज़ाक है...",
+      "taggedText": "[curious] आरव को लगा ये मज़ाक है...",
+      "emotionTags": [
+        "curious"
+      ],
+      "pauseTags": [],
+      "start": 5.4,
+      "end": 7.74
+    },
+    {
+      "text": "तभी उसके जूते भीग गए।",
+      "taggedText": "[gasps] तभी उसके *जूते भीग गए।*",
+      "emotionTags": [
+        "gasps"
+      ],
+      "pauseTags": [],
+      "start": 7.74,
+      "end": 9.54
+    },
+    {
+      "text": "पहला मिनट!",
+      "taggedText": "[excited] *पहला मिनट!*",
+      "emotionTags": [
+        "excited"
+      ],
+      "pauseTags": [],
+      "start": 9.54,
+      "end": 10.44
+    },
+    {
+      "text": "आरव भागकर दरवाज़े पर पहुँचा। दरवाज़ा हिला तक नहीं।",
+      "taggedText": "[nervously] आरव भागकर दरवाज़े पर पहुँचा। दरवाज़ा हिला तक नहीं।",
+      "emotionTags": [
+        "nervously"
+      ],
+      "pauseTags": [],
+      "start": 10.44,
+      "end": 13.44
+    },
+    {
+      "text": "दूसरा मिनट! पानी घुटनों तक आ गया।",
+      "taggedText": "[panicked] दूसरा मिनट! *पानी घुटनों तक आ गया।*",
+      "emotionTags": [
+        "panicked"
+      ],
+      "pauseTags": [],
+      "start": 13.44,
+      "end": 15.84
+    },
+    {
+      "text": "तभी उसे एक आवाज़ सुनाई दी।",
+      "taggedText": "[short pause] [whispers] तभी उसे एक आवाज़ सुनाई दी।",
+      "emotionTags": [
+        "whispers"
+      ],
+      "pauseTags": [
+        {
+          "tag": "short pause",
+          "dur": 0.45,
+          "offset": 0
+        }
+      ],
+      "start": 15.84,
+      "end": 18.323
+    },
+    {
+      "text": "टिक... टिक... टिक।",
+      "taggedText": "[ominously] *टिक... टिक... टिक।*",
+      "emotionTags": [
+        "ominously"
+      ],
+      "pauseTags": [],
+      "start": 18.323,
+      "end": 19.523
+    },
+    {
+      "text": "दीवार की घड़ी! पानी उसी के साथ बढ़ रहा था।",
+      "taggedText": "[realizing] *दीवार की घड़ी!* पानी उसी के साथ बढ़ रहा था।",
+      "emotionTags": [
+        "realizing"
+      ],
+      "pauseTags": [],
+      "start": 19.523,
+      "end": 22.823
+    },
+    {
+      "text": "सिर्फ दस सेकंड बचे थे।",
+      "taggedText": "[urgently] सिर्फ *दस सेकंड* बचे थे।",
+      "emotionTags": [
+        "urgently"
+      ],
+      "pauseTags": [],
+      "start": 22.823,
+      "end": 24.623
+    },
+    {
+      "text": "आरव ने छलाँग लगाई और घड़ी की बैटरी निकाल दी।",
+      "taggedText": "[excited] आरव ने छलाँग लगाई और घड़ी की *बैटरी निकाल दी।*",
+      "emotionTags": [
+        "excited"
+      ],
+      "pauseTags": [],
+      "start": 24.623,
+      "end": 27.923
+    },
+    {
+      "text": "पानी रुक गया।",
+      "taggedText": "[long pause] [relieved] पानी रुक गया।",
+      "emotionTags": [
+        "relieved"
+      ],
+      "pauseTags": [
+        {
+          "tag": "long pause",
+          "dur": 1.15,
+          "offset": 0
+        }
+      ],
+      "start": 27.923,
+      "end": 30.1
+    },
+    {
+      "text": "लेकिन बाहर एक बहुत बड़ी घड़ी अभी भी चल रही थी।",
+      "taggedText": "[whispers] लेकिन बाहर एक *बहुत बड़ी घड़ी* अभी भी चल रही थी।",
+      "emotionTags": [
+        "whispers"
+      ],
+      "pauseTags": [],
+      "start": 30.1,
+      "end": 33.7
+    }
+  ]
+}

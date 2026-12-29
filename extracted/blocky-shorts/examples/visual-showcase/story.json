@@ -1,0 +1,94 @@
+{
+  "title": "Visual Engine Showcase",
+  "logline": "Validation reel covering mountains, dense forest, reflective lake sunset, river, nighttime village, snow, desert, blue-hour city, indoor close-up, walking animation, and GLB loading.",
+  "aspect": "16:9",
+  "fps": 30,
+  "quality": "balanced",
+  "cast": {
+    "hero": { "preset": "kid" },
+    "guide": { "preset": "girl" },
+    "traveler": { "preset": "dad" }
+  },
+  "shots": [
+    {
+      "set": "mountain",
+      "look": "pixar-day",
+      "lines": [{ "text": "Alpine Valley", "dur": 1.0 }],
+      "cast": { "hero": { "spot": "trail", "expr": "surprised" } },
+      "camera": { "on": "hero", "shot": "wide", "lens": "24mm", "from": "front-right", "angle": "eye", "move": "push" }
+    },
+    {
+      "set": "forest",
+      "look": "golden-hour",
+      "sunbeams": true,
+      "lines": [{ "text": "Golden Forest", "dur": 1.0 }],
+      "cast": { "guide": { "spot": "path", "expr": "smile" } },
+      "camera": { "on": "guide", "shot": "full", "lens": "35mm", "from": "front", "move": "push" }
+    },
+    {
+      "set": "lake",
+      "look": "golden-hour",
+      "lines": [{ "text": "Lake Sunset", "dur": 1.0 }],
+      "cast": { "hero": { "spot": "dock", "expr": "proud" } },
+      "camera": { "on": "hero", "shot": "wide", "lens": "24mm", "from": "front-right", "angle": "eye", "move": "static" }
+    },
+    {
+      "set": "river",
+      "look": "pixar-day",
+      "lines": [{ "text": "Mountain River", "dur": 1.0 }],
+      "cast": { "traveler": { "spot": "bridge", "expr": "happy" } },
+      "camera": { "on": "traveler", "shot": "wide", "lens": "24mm", "from": "front-left", "angle": "high", "move": "static" }
+    },
+    {
+      "set": "village",
+      "look": "night",
+      "lines": [{ "text": "Night Village", "dur": 1.0 }],
+      "cast": { "hero": { "spot": "well", "expr": "smile" } },
+      "camera": { "on": "hero", "shot": "wide", "lens": "35mm", "from": "front-right", "move": "static" }
+    },
+    {
+      "set": "snow",
+      "look": "arctic",
+      "weather": "snow",
+      "lines": [{ "text": "Winter Snow", "dur": 1.0 }],
+      "cast": { "guide": { "spot": "center", "expr": "excited" } },
+      "camera": { "on": "guide", "shot": "wide", "lens": "24mm", "from": "front-right", "move": "static" }
+    },
+    {
+      "set": "desert",
+      "look": "desert",
+      "lines": [{ "text": "Desert Dunes", "dur": 1.0 }],
+      "cast": { "traveler": { "spot": "center", "expr": "cool" } },
+      "camera": { "on": "traveler", "shot": "wide", "lens": "24mm", "from": "front-left", "move": "static" }
+    },
+    {
+      "set": "city",
+      "look": "blue-hour",
+      "lines": [{ "text": "Blue Hour City", "dur": 1.0 }],
+      "cast": { "hero": { "spot": "sidewalk", "expr": "smirk" } },
+      "camera": { "on": "hero", "shot": "wide", "lens": "24mm", "from": "front-right", "move": "static" }
+    },
+    {
+      "set": "living_room",
+      "look": "warm-interior",
+      "lines": [{ "text": "Portrait Close-up", "dur": 1.0 }],
+      "cast": { "guide": { "spot": "center", "expr": "smile" } },
+      "camera": { "on": "guide", "shot": "close", "lens": "85mm", "from": "front", "move": "static" }
+    },
+    {
+      "set": "park",
+      "look": "pixar-day",
+      "lines": [{ "text": "Walk + GLB", "dur": 1.0 }],
+      "cast": {
+        "hero": {
+          "at": [-2, 0, 5],
+          "do": [{ "do": "walk", "at": 0, "to": [3, 0, 5], "dur": 1.0 }]
+        }
+      },
+      "props": [
+        { "model": "gem_totem.glb", "at": [4.2, 0, 3.2], "height": 2.4 }
+      ],
+      "camera": { "on": "hero", "shot": "full", "lens": "35mm", "from": "front-left", "move": "static" }
+    }
+  ]
+}

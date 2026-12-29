@@ -1,0 +1,678 @@
+{
+ "version": "6.0",
+ "scaleMode": "realistic",
+ "unitsPerMeter": 2,
+ "characterStyle": "cinematic-youth",
+ "fps": 24,
+ "frames": 823,
+ "duration": 34.300000000000004,
+ "aspect": "9:16",
+ "quality": "balanced",
+ "defaultQuality": "balanced",
+ "defaultResolution": "720p",
+ "width": 720,
+ "height": 1280,
+ "renderWidth": 180,
+ "renderHeight": 320,
+ "timing": "estimate",
+ "shots": [
+  {
+   "i": 0,
+   "start": 0,
+   "end": 3,
+   "set": "classroom",
+   "emotion": "mysterious",
+   "look": "warm-interior",
+   "lines": [
+    "एक क्लासरूम। एक बंद दरवाज़ा। और एक अजीब नियम।"
+   ]
+  },
+  {
+   "i": 1,
+   "start": 3,
+   "end": 5.4,
+   "set": "classroom",
+   "emotion": "whispers",
+   "look": "warm-interior",
+   "lines": [
+    "हर एक मिनट में पानी ऊपर चढ़ेगा।"
+   ]
+  },
+  {
+   "i": 2,
+   "start": 5.4,
+   "end": 7.74,
+   "set": "classroom",
+   "emotion": "curious",
+   "look": "warm-interior",
+   "lines": [
+    "आरव को लगा ये मज़ाक है..."
+   ]
+  },
+  {
+   "i": 3,
+   "start": 7.74,
+   "end": 9.54,
+   "set": "classroom",
+   "emotion": "gasps",
+   "look": "teal-orange",
+   "lines": [
+    "तभी उसके जूते भीग गए।"
+   ]
+  },
+  {
+   "i": 4,
+   "start": 9.54,
+   "end": 10.44,
+   "set": "classroom",
+   "emotion": "excited",
+   "look": "teal-orange",
+   "lines": [
+    "पहला मिनट!"
+   ]
+  },
+  {
+   "i": 5,
+   "start": 10.44,
+   "end": 13.44,
+   "set": "classroom",
+   "emotion": "nervously",
+   "look": "blue-hour",
+   "lines": [
+    "आरव भागकर दरवाज़े पर पहुँचा। दरवाज़ा हिला तक नहीं।"
+   ]
+  },
+  {
+   "i": 6,
+   "start": 13.44,
+   "end": 15.84,
+   "set": "classroom",
+   "emotion": "panicked",
+   "look": "blue-hour",
+   "lines": [
+    "दूसरा मिनट! पानी घुटनों तक आ गया।"
+   ]
+  },
+  {
+   "i": 7,
+   "start": 15.84,
+   "end": 18.323,
+   "set": "classroom",
+   "emotion": "whispers",
+   "look": "blue-hour",
+   "lines": [
+    "तभी उसे एक आवाज़ सुनाई दी।"
+   ]
+  },
+  {
+   "i": 8,
+   "start": 18.323,
+   "end": 19.523,
+   "set": "classroom",
+   "emotion": "ominously",
+   "look": "horror",
+   "lines": [
+    "टिक... टिक... टिक।"
+   ]
+  },
+  {
+   "i": 9,
+   "start": 19.523,
+   "end": 22.823,
+   "set": "classroom",
+   "emotion": "realizing",
+   "look": "teal-orange",
+   "lines": [
+    "दीवार की घड़ी! पानी उसी के साथ बढ़ रहा था।"
+   ]
+  },
+  {
+   "i": 10,
+   "start": 22.823,
+   "end": 24.623,
+   "set": "classroom",
+   "emotion": "urgently",
+   "look": "teal-orange",
+   "lines": [
+    "सिर्फ दस सेकंड बचे थे।"
+   ]
+  },
+  {
+   "i": 11,
+   "start": 24.623,
+   "end": 27.923,
+   "set": "classroom",
+   "emotion": "excited",
+   "look": "warm-interior",
+   "lines": [
+    "आरव ने छलाँग लगाई और घड़ी की बैटरी निकाल दी।"
+   ]
+  },
+  {
+   "i": 12,
+   "start": 27.923,
+   "end": 30.1,
+   "set": "classroom",
+   "emotion": "relieved",
+   "look": "pixar-day",
+   "lines": [
+    "पानी रुक गया।"
+   ]
+  },
+  {
+   "i": 13,
+   "start": 30.1,
+   "end": 34.3,
+   "set": "hallway",
+   "emotion": "whispers",
+   "look": "blue-hour",
+   "lines": [
+    "लेकिन बाहर एक बहुत बड़ी घड़ी अभी भी चल रही थी।"
+   ]
+  }
+ ],
+ "lines": [
+  {
+   "text": "एक क्लासरूम। एक बंद दरवाज़ा। और एक अजीब नियम।",
+   "taggedText": "[mysterious] एक क्लासरूम। एक बंद दरवाज़ा। *और एक अजीब नियम।*",
+   "emotionTags": [
+    "mysterious"
+   ],
+   "start": 0,
+   "end": 3
+  },
+  {
+   "text": "हर एक मिनट में पानी ऊपर चढ़ेगा।",
+   "taggedText": "[whispers] हर एक मिनट में पानी ऊपर चढ़ेगा।",
+   "emotionTags": [
+    "whispers"
+   ],
+   "start": 3,
+   "end": 5.4
+  },
+  {
+   "text": "आरव को लगा ये मज़ाक है...",
+   "taggedText": "[curious] आरव को लगा ये मज़ाक है...",
+   "emotionTags": [
+    "curious"
+   ],
+   "start": 5.4,
+   "end": 7.74
+  },
+  {
+   "text": "तभी उसके जूते भीग गए।",
+   "taggedText": "[gasps] तभी उसके *जूते भीग गए।*",
+   "emotionTags": [
+    "gasps"
+   ],
+   "start": 7.74,
+   "end": 9.54
+  },
+  {
+   "text": "पहला मिनट!",
+   "taggedText": "[excited] *पहला मिनट!*",
+   "emotionTags": [
+    "excited"
+   ],
+   "start": 9.54,
+   "end": 10.44
+  },
+  {
+   "text": "आरव भागकर दरवाज़े पर पहुँचा। दरवाज़ा हिला तक नहीं।",
+   "taggedText": "[nervously] आरव भागकर दरवाज़े पर पहुँचा। दरवाज़ा हिला तक नहीं।",
+   "emotionTags": [
+    "nervously"
+   ],
+   "start": 10.44,
+   "end": 13.44
+  },
+  {
+   "text": "दूसरा मिनट! पानी घुटनों तक आ गया।",
+   "taggedText": "[panicked] दूसरा मिनट! *पानी घुटनों तक आ गया।*",
+   "emotionTags": [
+    "panicked"
+   ],
+   "start": 13.44,
+   "end": 15.84
+  },
+  {
+   "text": "तभी उसे एक आवाज़ सुनाई दी।",
+   "taggedText": "[short pause] [whispers] तभी उसे एक आवाज़ सुनाई दी।",
+   "emotionTags": [
+    "whispers"
+   ],
+   "start": 15.84,
+   "end": 18.323
+  },
+  {
+   "text": "टिक... टिक... टिक।",
+   "taggedText": "[ominously] *टिक... टिक... टिक।*",
+   "emotionTags": [
+    "ominously"
+   ],
+   "start": 18.323,
+   "end": 19.523
+  },
+  {
+   "text": "दीवार की घड़ी! पानी उसी के साथ बढ़ रहा था।",
+   "taggedText": "[realizing] *दीवार की घड़ी!* पानी उसी के साथ बढ़ रहा था।",
+   "emotionTags": [
+    "realizing"
+   ],
+   "start": 19.523,
+   "end": 22.823
+  },
+  {
+   "text": "सिर्फ दस सेकंड बचे थे।",
+   "taggedText": "[urgently] सिर्फ *दस सेकंड* बचे थे।",
+   "emotionTags": [
+    "urgently"
+   ],
+   "start": 22.823,
+   "end": 24.623
+  },
+  {
+   "text": "आरव ने छलाँग लगाई और घड़ी की बैटरी निकाल दी।",
+   "taggedText": "[excited] आरव ने छलाँग लगाई और घड़ी की *बैटरी निकाल दी।*",
+   "emotionTags": [
+    "excited"
+   ],
+   "start": 24.623,
+   "end": 27.923
+  },
+  {
+   "text": "पानी रुक गया।",
+   "taggedText": "[long pause] [relieved] पानी रुक गया।",
+   "emotionTags": [
+    "relieved"
+   ],
+   "start": 27.923,
+   "end": 30.1
+  },
+  {
+   "text": "लेकिन बाहर एक बहुत बड़ी घड़ी अभी भी चल रही थी।",
+   "taggedText": "[whispers] लेकिन बाहर एक *बहुत बड़ी घड़ी* अभी भी चल रही थी।",
+   "emotionTags": [
+    "whispers"
+   ],
+   "start": 30.1,
+   "end": 33.7
+  }
+ ],
+ "qa": {
+  "scaleMode": "realistic",
+  "unitsPerMeter": 2,
+  "characters": {
+   "aarav": {
+    "heightMeters": 1.42,
+    "heightUnits": 2.84,
+    "worldScale": 0.493
+   }
+  },
+  "issueCount": 2,
+  "errors": 0,
+  "warnings": 0,
+  "issues": [
+   {
+    "severity": "info",
+    "category": "camera",
+    "message": "4 consecutive shots use \"full\" framing — consider varying shot size for cinematic rhythm",
+    "shot": 4
+   },
+   {
+    "severity": "info",
+    "category": "camera",
+    "message": "4 consecutive shots use \"full\" framing — consider varying shot size for cinematic rhythm",
+    "shot": 13
+   }
+  ]
+ },
+ "warnings": [],
+ "library": {
+  "sets": [
+   "plaza",
+   "street",
+   "living_room",
+   "bedroom",
+   "classroom",
+   "office",
+   "farm",
+   "clinic",
+   "studio",
+   "kitchen",
+   "hallway",
+   "park",
+   "beach",
+   "space",
+   "ocean_wave",
+   "cliff_road",
+   "cloud_deck",
+   "mountain",
+   "forest",
+   "lake",
+   "river",
+   "village",
+   "snow",
+   "desert",
+   "city",
+   "material_lab"
+  ],
+  "props": [
+   "bulb",
+   "phone",
+   "book",
+   "paper",
+   "cup",
+   "coffee",
+   "pizza",
+   "trophy",
+   "money",
+   "gavel",
+   "mic",
+   "balloon",
+   "cake",
+   "alarm",
+   "laptop",
+   "sign",
+   "box",
+   "ball",
+   "tv",
+   "table",
+   "chair",
+   "podium",
+   "bed",
+   "tree",
+   "rock",
+   "sword",
+   "car",
+   "police_car",
+   "ambulance",
+   "bus",
+   "bike",
+   "skateboard",
+   "rocket",
+   "burger",
+   "donut",
+   "icecream",
+   "fries",
+   "soda",
+   "apple",
+   "pc",
+   "controller",
+   "flashlight",
+   "umbrella",
+   "guitar",
+   "trashcan",
+   "clock",
+   "shield",
+   "wand",
+   "potion",
+   "chest",
+   "key",
+   "crown",
+   "bomb",
+   "basketball",
+   "soccer",
+   "chicken",
+   "rooster",
+   "dog",
+   "cat",
+   "cow",
+   "sheep",
+   "bunny",
+   "bird",
+   "bush",
+   "cactus",
+   "flower",
+   "surfboard",
+   "drums",
+   "campfire",
+   "torch",
+   "flag",
+   "cracked_boulder",
+   "rusty_metal_orb",
+   "door",
+   "battery",
+   "school_bag",
+   "water_plane"
+  ],
+  "actions": [
+   "clap",
+   "wave",
+   "point",
+   "cheer",
+   "jump",
+   "dance",
+   "bow",
+   "slam",
+   "facepalm",
+   "shrug",
+   "think",
+   "yawn",
+   "stretch",
+   "tremble",
+   "shake",
+   "scared",
+   "cry",
+   "laugh",
+   "nod",
+   "headshake",
+   "look",
+   "talk",
+   "hold",
+   "show",
+   "fall",
+   "faint",
+   "spin",
+   "panic",
+   "salute",
+   "flex",
+   "type",
+   "eat",
+   "sneak",
+   "kneel",
+   "hug",
+   "sleepstand",
+   "pose",
+   "gasp",
+   "whisper",
+   "realize",
+   "relieved",
+   "sigh",
+   "look_down",
+   "reach",
+   "reach_up",
+   "grab_clock",
+   "pull_door",
+   "inspect",
+   "shield_rain",
+   "splash_react",
+   "wade",
+   "urgent_run",
+   "sit_tense",
+   "stand_up"
+  ],
+  "expressions": [
+   "smile",
+   "grin",
+   "happy",
+   "laugh",
+   "smirk",
+   "surprised",
+   "shock",
+   "scared",
+   "sad",
+   "cry",
+   "angry",
+   "furious",
+   "sleepy",
+   "asleep",
+   "yawn",
+   "strain",
+   "sus",
+   "love",
+   "dead",
+   "wink",
+   "nervous",
+   "blank",
+   "evil",
+   "cool",
+   "disgust",
+   "proud",
+   "dizzy",
+   "cringe",
+   "talk",
+   "excited",
+   "money",
+   "confused",
+   "bored",
+   "sly",
+   "robot",
+   "starstruck",
+   "hypno",
+   "heroic",
+   "shy",
+   "ko",
+   "neutral",
+   "mysterious",
+   "whisper",
+   "curious",
+   "panicked",
+   "relieved",
+   "realizing",
+   "determined",
+   "sighs",
+   "breathless"
+  ],
+  "emotions": [
+   "neutral",
+   "mysterious",
+   "whispers",
+   "whisper",
+   "whispering",
+   "curious",
+   "gasps",
+   "gasp",
+   "shocked",
+   "excited",
+   "nervously",
+   "nervous",
+   "anxious",
+   "panicked",
+   "panic",
+   "shouting",
+   "breathless",
+   "scared",
+   "frightened",
+   "relieved",
+   "happy",
+   "angry",
+   "sad",
+   "crying",
+   "realizing",
+   "realize",
+   "urgently",
+   "urgent",
+   "ominously",
+   "sighs",
+   "sigh",
+   "determined",
+   "confused"
+  ],
+  "presets": [
+   "kid",
+   "girl",
+   "boy",
+   "dad",
+   "mom",
+   "grandma",
+   "grandpa",
+   "teacher",
+   "mayor",
+   "boss",
+   "worker",
+   "chef",
+   "doctor",
+   "dentist",
+   "cop",
+   "farmer",
+   "gamer",
+   "noob",
+   "king",
+   "robot",
+   "villain",
+   "astronaut",
+   "ninja",
+   "knight",
+   "wizard",
+   "pirate",
+   "firefighter",
+   "scientist",
+   "athlete",
+   "superhero",
+   "zombie",
+   "alien",
+   "baker",
+   "judge",
+   "waiter",
+   "mechanic",
+   "streamer"
+  ],
+  "looks": [
+   "pixar-day",
+   "golden-hour",
+   "blue-hour",
+   "tropical-wave",
+   "teal-orange",
+   "warm-interior",
+   "noir",
+   "neon-night",
+   "cyberpunk",
+   "horror",
+   "pastel",
+   "arctic",
+   "desert"
+  ],
+  "qualities": [
+   "preview",
+   "balanced",
+   "high",
+   "cinematic"
+  ],
+  "lenses": [
+   "18mm",
+   "24mm",
+   "35mm",
+   "50mm",
+   "85mm",
+   "100mm"
+  ],
+  "icons": [
+   "exclaim",
+   "question",
+   "interrobang",
+   "zzz",
+   "anger",
+   "heart",
+   "sweat",
+   "dots",
+   "note",
+   "dollar",
+   "star",
+   "skull",
+   "check",
+   "cross",
+   "fire",
+   "bulb",
+   "clap",
+   "sleep",
+   "yawn",
+   "sneeze",
+   "laugh",
+   "face",
+   "phone",
+   "clock",
+   "stop"
+  ]
+ }
+}

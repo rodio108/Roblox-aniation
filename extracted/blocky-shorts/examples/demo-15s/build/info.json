@@ -1,0 +1,457 @@
+{
+ "fps": 24,
+ "frames": 360,
+ "duration": 15.000000000000002,
+ "aspect": "16:9",
+ "quality": "balanced",
+ "width": 1280,
+ "height": 720,
+ "renderWidth": 320,
+ "renderHeight": 180,
+ "timing": "estimated",
+ "shots": [
+  {
+   "i": 0,
+   "start": 0,
+   "end": 1.3,
+   "set": "mountain",
+   "look": "pixar-day",
+   "lines": [
+    "*BLOCKY SHORTS v4.5* · Ridged Terrain & PBR"
+   ]
+  },
+  {
+   "i": 1,
+   "start": 1.3,
+   "end": 2.6,
+   "set": "forest",
+   "look": "golden-hour",
+   "lines": [
+    "*Volumetric Sunbeams* · Wind & Alpha Foliage"
+   ]
+  },
+  {
+   "i": 2,
+   "start": 2.6,
+   "end": 3.9,
+   "set": "lake",
+   "look": "golden-hour",
+   "lines": [
+    "*Planar Water Reflections* · Sunset Sky & Clouds"
+   ]
+  },
+  {
+   "i": 3,
+   "start": 3.9,
+   "end": 5.2,
+   "set": "river",
+   "look": "pixar-day",
+   "lines": [
+    "*Flowing River Shader* · Normal Waves & Bridge"
+   ]
+  },
+  {
+   "i": 4,
+   "start": 5.2,
+   "end": 6.5,
+   "set": "village",
+   "look": "night",
+   "lines": [
+    "*Night Emissives* · Smoke, Lanterns & Fireflies"
+   ]
+  },
+  {
+   "i": 5,
+   "start": 6.5,
+   "end": 7.8,
+   "set": "snow",
+   "look": "arctic",
+   "lines": [
+    "*Winter Snow* · Particles, Cabin & Frozen Pond"
+   ]
+  },
+  {
+   "i": 6,
+   "start": 7.8,
+   "end": 9.1,
+   "set": "desert",
+   "look": "desert",
+   "lines": [
+    "*Desert Dunes* · Mesas, Dust & Heat Haze"
+   ]
+  },
+  {
+   "i": 7,
+   "start": 9.1,
+   "end": 10.4,
+   "set": "city",
+   "look": "blue-hour",
+   "lines": [
+    "*Blue-Hour City* · Glass, Lights & Skyscrapers"
+   ]
+  },
+  {
+   "i": 8,
+   "start": 10.4,
+   "end": 11.7,
+   "set": "classroom",
+   "look": "warm-interior",
+   "lines": [
+    "*Balanced Interiors* · Articulated Seated Knees"
+   ]
+  },
+  {
+   "i": 9,
+   "start": 11.7,
+   "end": 13.1,
+   "set": "living_room",
+   "look": "warm-interior",
+   "lines": [
+    "*85mm Portrait* · SSS Skin, Iris & Hair Detail"
+   ]
+  },
+  {
+   "i": 10,
+   "start": 13.1,
+   "end": 15,
+   "set": "park",
+   "look": "pixar-day",
+   "lines": [
+    "*Walk + GLB + Pond* · 25 Sets · 13 Looks"
+   ]
+  }
+ ],
+ "lines": [
+  {
+   "text": "*BLOCKY SHORTS v4.5* · Ridged Terrain & PBR",
+   "start": 0,
+   "end": 1.3
+  },
+  {
+   "text": "*Volumetric Sunbeams* · Wind & Alpha Foliage",
+   "start": 1.3,
+   "end": 2.6
+  },
+  {
+   "text": "*Planar Water Reflections* · Sunset Sky & Clouds",
+   "start": 2.6,
+   "end": 3.9
+  },
+  {
+   "text": "*Flowing River Shader* · Normal Waves & Bridge",
+   "start": 3.9,
+   "end": 5.2
+  },
+  {
+   "text": "*Night Emissives* · Smoke, Lanterns & Fireflies",
+   "start": 5.2,
+   "end": 6.5
+  },
+  {
+   "text": "*Winter Snow* · Particles, Cabin & Frozen Pond",
+   "start": 6.5,
+   "end": 7.8
+  },
+  {
+   "text": "*Desert Dunes* · Mesas, Dust & Heat Haze",
+   "start": 7.8,
+   "end": 9.1
+  },
+  {
+   "text": "*Blue-Hour City* · Glass, Lights & Skyscrapers",
+   "start": 9.1,
+   "end": 10.4
+  },
+  {
+   "text": "*Balanced Interiors* · Articulated Seated Knees",
+   "start": 10.4,
+   "end": 11.7
+  },
+  {
+   "text": "*85mm Portrait* · SSS Skin, Iris & Hair Detail",
+   "start": 11.7,
+   "end": 13.1
+  },
+  {
+   "text": "*Walk + GLB + Pond* · 25 Sets · 13 Looks",
+   "start": 13.1,
+   "end": 15
+  }
+ ],
+ "warnings": [],
+ "library": {
+  "sets": [
+   "plaza",
+   "street",
+   "living_room",
+   "bedroom",
+   "classroom",
+   "office",
+   "farm",
+   "clinic",
+   "studio",
+   "kitchen",
+   "hallway",
+   "park",
+   "beach",
+   "space",
+   "ocean_wave",
+   "cliff_road",
+   "cloud_deck",
+   "mountain",
+   "forest",
+   "lake",
+   "river",
+   "village",
+   "snow",
+   "desert",
+   "city"
+  ],
+  "props": [
+   "bulb",
+   "phone",
+   "book",
+   "paper",
+   "cup",
+   "coffee",
+   "pizza",
+   "trophy",
+   "money",
+   "gavel",
+   "mic",
+   "balloon",
+   "cake",
+   "alarm",
+   "laptop",
+   "sign",
+   "box",
+   "ball",
+   "tv",
+   "table",
+   "chair",
+   "podium",
+   "bed",
+   "tree",
+   "rock",
+   "sword",
+   "car",
+   "police_car",
+   "ambulance",
+   "bus",
+   "bike",
+   "skateboard",
+   "rocket",
+   "burger",
+   "donut",
+   "icecream",
+   "fries",
+   "soda",
+   "apple",
+   "pc",
+   "controller",
+   "flashlight",
+   "umbrella",
+   "guitar",
+   "trashcan",
+   "clock",
+   "shield",
+   "wand",
+   "potion",
+   "chest",
+   "key",
+   "crown",
+   "bomb",
+   "basketball",
+   "soccer",
+   "chicken",
+   "rooster",
+   "dog",
+   "cat",
+   "cow",
+   "sheep",
+   "bunny",
+   "bird",
+   "bush",
+   "cactus",
+   "flower",
+   "surfboard",
+   "drums"
+  ],
+  "actions": [
+   "clap",
+   "wave",
+   "point",
+   "cheer",
+   "jump",
+   "dance",
+   "bow",
+   "slam",
+   "facepalm",
+   "shrug",
+   "think",
+   "yawn",
+   "stretch",
+   "tremble",
+   "shake",
+   "scared",
+   "cry",
+   "laugh",
+   "nod",
+   "headshake",
+   "look",
+   "talk",
+   "hold",
+   "show",
+   "fall",
+   "faint",
+   "spin",
+   "panic",
+   "salute",
+   "flex",
+   "type",
+   "eat",
+   "sneak",
+   "kneel",
+   "hug",
+   "sleepstand",
+   "pose"
+  ],
+  "expressions": [
+   "smile",
+   "grin",
+   "happy",
+   "laugh",
+   "smirk",
+   "surprised",
+   "shock",
+   "scared",
+   "sad",
+   "cry",
+   "angry",
+   "furious",
+   "sleepy",
+   "asleep",
+   "yawn",
+   "strain",
+   "sus",
+   "love",
+   "dead",
+   "wink",
+   "nervous",
+   "blank",
+   "evil",
+   "cool",
+   "disgust",
+   "proud",
+   "dizzy",
+   "cringe",
+   "talk",
+   "excited",
+   "money",
+   "confused",
+   "bored",
+   "sly",
+   "robot",
+   "starstruck",
+   "hypno",
+   "heroic",
+   "shy",
+   "ko"
+  ],
+  "presets": [
+   "kid",
+   "girl",
+   "boy",
+   "dad",
+   "mom",
+   "grandma",
+   "grandpa",
+   "teacher",
+   "mayor",
+   "boss",
+   "worker",
+   "chef",
+   "doctor",
+   "dentist",
+   "cop",
+   "farmer",
+   "gamer",
+   "noob",
+   "king",
+   "robot",
+   "villain",
+   "astronaut",
+   "ninja",
+   "knight",
+   "wizard",
+   "pirate",
+   "firefighter",
+   "scientist",
+   "athlete",
+   "superhero",
+   "zombie",
+   "alien",
+   "baker",
+   "judge",
+   "waiter",
+   "mechanic",
+   "streamer"
+  ],
+  "looks": [
+   "pixar-day",
+   "golden-hour",
+   "blue-hour",
+   "tropical-wave",
+   "teal-orange",
+   "warm-interior",
+   "noir",
+   "neon-night",
+   "cyberpunk",
+   "horror",
+   "pastel",
+   "arctic",
+   "desert"
+  ],
+  "qualities": [
+   "preview",
+   "balanced",
+   "high",
+   "cinematic"
+  ],
+  "lenses": [
+   "18mm",
+   "24mm",
+   "35mm",
+   "50mm",
+   "85mm",
+   "100mm"
+  ],
+  "icons": [
+   "exclaim",
+   "question",
+   "interrobang",
+   "zzz",
+   "anger",
+   "heart",
+   "sweat",
+   "dots",
+   "note",
+   "dollar",
+   "star",
+   "skull",
+   "check",
+   "cross",
+   "fire",
+   "bulb",
+   "clap",
+   "sleep",
+   "yawn",
+   "sneeze",
+   "laugh",
+   "face",
+   "phone",
+   "clock",
+   "stop"
+  ]
+ }
+}

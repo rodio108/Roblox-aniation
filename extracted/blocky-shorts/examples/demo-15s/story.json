@@ -1,0 +1,185 @@
+{
+  "title": "Blocky Shorts v4.5 Demo",
+  "logline": "15-second showcase of upgraded 3D terrain, shaders, planar water, atmosphere, lighting, characters, interactions, and GLB support.",
+  "aspect": "16:9",
+  "fps": 24,
+  "quality": "balanced",
+  "tail": 0.0,
+  "style": {
+    "caption": { "size": 40, "y": 0.88, "anim": "pop", "stroke": 6, "color": "#ffffff", "highlight": "#ffdc1f" },
+    "clapBursts": true,
+    "progress": true,
+    "highlight": "#ffdc1f",
+    "grain": 0.018
+  },
+  "cast": {
+    "hero": { "preset": "kid" },
+    "girl": { "preset": "girl" },
+    "boy": { "preset": "boy" },
+    "dad": { "preset": "dad" },
+    "mom": { "preset": "mom" },
+    "teacher": { "preset": "teacher" },
+    "wizard": { "preset": "wizard" },
+    "knight": { "preset": "knight" },
+    "astro": { "preset": "astronaut" },
+    "pirate": { "preset": "pirate" },
+    "farmer": { "preset": "farmer" },
+    "robot": { "preset": "robot" },
+    "chef": { "preset": "chef" },
+    "cop": { "preset": "cop" },
+    "streamer": { "preset": "streamer" }
+  },
+  "shots": [
+    {
+      "set": "mountain",
+      "look": "pixar-day",
+      "in": "fade",
+      "lines": [{ "text": "*BLOCKY SHORTS v4.5* · Ridged Terrain & PBR", "dur": 1.3 }],
+      "cast": {
+        "hero": { "spot": "trail", "expr": "excited", "do": [{ "do": "wave", "at": 0, "dur": 1.3 }] },
+        "farmer": { "at": [3.8, 0, 2.2], "face": "front", "expr": "smile", "do": [{ "do": "cheer", "at": 0.1, "dur": 1.2 }] }
+      },
+      "props": [{ "type": "dog", "at": [-1.8, 0, 3.3], "yaw": 28 }],
+      "camera": { "on": ["hero", "farmer"], "shot": "wide", "lens": "24mm", "from": "front", "move": "push", "amount": 0.16 },
+      "fx": [{ "sfx": "day_chime", "at": 0.0, "gain": 0.6 }]
+    },
+    {
+      "set": "forest",
+      "look": "golden-hour",
+      "sunbeams": true,
+      "lines": [{ "text": "*Volumetric Sunbeams* · Wind & Alpha Foliage", "dur": 1.3 }],
+      "cast": {
+        "girl": { "at": [-2.2, 0, 4.4], "expr": "happy", "do": [{ "do": "walk", "at": 0, "to": [0.6, 0, 4.4], "dur": 1.3 }] },
+        "wizard": { "at": [3.5, 0, 1.6], "face": "girl", "expr": "proud", "hold": "wand", "do": [{ "do": "point", "dir": "up", "at": 0.1, "dur": 1.2 }] }
+      },
+      "props": [{ "type": "bunny", "at": [-3.0, 0, 2.8], "yaw": 35 }],
+      "camera": { "on": ["girl", "wizard"], "shot": "full", "lens": "35mm", "from": "front", "move": "track-right", "amount": 0.22 },
+      "fx": [{ "sfx": "sparkle", "at": 0.1, "gain": 0.55 }, { "sfx": "whoosh", "at": 0.0, "gain": 0.45 }]
+    },
+    {
+      "set": "lake",
+      "look": "golden-hour",
+      "lines": [{ "text": "*Planar Water Reflections* · Sunset Sky & Clouds", "dur": 1.3 }],
+      "cast": {
+        "hero": { "at": [-1.05, 0.66, -5.8], "expr": "happy", "do": [{ "do": "cheer", "at": 0.05, "dur": 1.25 }] },
+        "dad": { "at": [1.05, 0.66, -5.8], "face": "front", "expr": "smile", "do": [{ "do": "wave", "at": 0.1, "dur": 1.2 }] }
+      },
+      "camera": { "on": ["hero", "dad"], "shot": "wide", "lens": "24mm", "from": "front", "angle": "eye", "move": "orbit-right", "amount": 0.16 },
+      "fx": [{ "sfx": "whoosh", "at": 0.0, "gain": 0.4 }]
+    },
+    {
+      "set": "river",
+      "look": "pixar-day",
+      "lines": [{ "text": "*Flowing River Shader* · Normal Waves & Bridge", "dur": 1.3 }],
+      "cast": {
+        "dad": { "at": [-1.3, 1.65, -2], "expr": "smile", "do": [{ "do": "wave", "at": 0, "dur": 1.3 }] },
+        "mom": { "at": [1.4, 1.65, -2], "face": "dad", "expr": "grin", "do": [{ "do": "talk", "at": 0, "dur": 1.3 }] }
+      },
+      "props": [{ "type": "bird", "at": [2.2, 2.55, -1.6], "yaw": -35, "floating": true }],
+      "camera": { "on": ["dad", "mom"], "shot": "wide", "lens": "24mm", "from": "front-left", "angle": "high", "move": "push", "amount": 0.16 },
+      "fx": [{ "sfx": "swish", "at": 0.0, "gain": 0.45 }]
+    },
+    {
+      "set": "village",
+      "look": "night",
+      "lines": [{ "text": "*Night Emissives* · Smoke, Lanterns & Fireflies", "dur": 1.3 }],
+      "cast": {
+        "hero": { "at": [0.0, 0, 1.2], "expr": "excited", "do": [{ "do": "wave", "at": 0, "dur": 1.3 }] },
+        "knight": { "at": [-3.1, 0, 0.2], "face": "front", "expr": "heroic", "do": [{ "do": "salute", "at": 0.1, "dur": 1.2 }] },
+        "astro": { "at": [3.2, 0, 0.4], "face": "front", "expr": "cool", "do": [{ "do": "dance", "at": 0.05, "dur": 1.25 }] }
+      },
+      "camera": { "on": ["knight", "astro"], "shot": "wide", "lens": "35mm", "from": "front-right", "move": "push", "amount": 0.14 },
+      "fx": [
+        { "sparkle": "hero", "at": 0.35 },
+        { "sfx": "night_hit", "at": 0.0, "gain": 0.55 }
+      ]
+    },
+    {
+      "set": "snow",
+      "look": "arctic",
+      "weather": "snow",
+      "lines": [{ "text": "*Winter Snow* · Particles, Cabin & Frozen Pond", "dur": 1.3 }],
+      "cast": {
+        "girl": { "at": [-1.0, 0, 3.8], "expr": "excited", "do": [{ "do": "jump", "at": 0.15, "dur": 0.8 }] },
+        "pirate": { "at": [3.0, 0, 3.0], "face": "girl", "expr": "laugh", "do": [{ "do": "cheer", "at": 0.05, "dur": 1.25 }] }
+      },
+      "props": [{ "type": "cat", "at": [-2.8, 0, 4.2], "yaw": 30 }],
+      "camera": { "on": ["girl", "pirate"], "shot": "wide", "lens": "24mm", "from": "front-right", "move": "orbit-left", "amount": 0.18 },
+      "fx": [{ "sfx": "boing", "at": 0.15, "gain": 0.55 }, { "sfx": "whoosh", "at": 0.0, "gain": 0.4 }]
+    },
+    {
+      "set": "desert",
+      "look": "desert",
+      "lines": [{ "text": "*Desert Dunes* · Mesas, Dust & Heat Haze", "dur": 1.3 }],
+      "cast": {
+        "chef": { "spot": "center", "expr": "grin", "do": [{ "do": "flex", "at": 0.05, "dur": 1.25 }] },
+        "robot": { "at": [3.6, 0, 4.4], "face": "chef", "expr": "robot", "do": [{ "do": "wave", "at": 0.1, "dur": 1.2 }] }
+      },
+      "camera": { "on": ["chef", "robot"], "shot": "wide", "lens": "24mm", "from": "front-left", "move": "track-left", "amount": 0.2 },
+      "fx": [{ "sfx": "swish", "at": 0.0, "gain": 0.45 }]
+    },
+    {
+      "set": "city",
+      "look": "blue-hour",
+      "lines": [{ "text": "*Blue-Hour City* · Glass, Lights & Skyscrapers", "dur": 1.3 }],
+      "cast": {
+        "streamer": { "at": [1.5, 0.28, 7.6], "expr": "cool", "do": [{ "do": "dance", "at": 0, "dur": 1.3 }] },
+        "cop": { "at": [-2.4, 0.28, 7.6], "face": "front", "expr": "smile", "do": [{ "do": "wave", "at": 0.1, "dur": 1.2 }] }
+      },
+      "camera": { "on": ["streamer", "cop"], "shot": "wide", "lens": "24mm", "from": "front-right", "move": "push", "amount": 0.16 },
+      "fx": [{ "sfx": "whoosh", "at": 0.0, "gain": 0.45 }]
+    },
+    {
+      "set": "classroom",
+      "look": "warm-interior",
+      "setOpts": { "board": "BLOCKY SHORTS\nv4.5 UPGRADE" },
+      "lines": [{ "text": "*Balanced Interiors* · Articulated Seated Knees", "dur": 1.3 }],
+      "cast": {
+        "hero": { "spot": "desk2", "expr": "happy", "do": [{ "do": "clap", "at": 0.3, "dur": 0.9, "burst": true }] },
+        "girl": { "spot": "desk1", "expr": "smile" },
+        "boy": { "spot": "desk3", "expr": "grin" },
+        "teacher": { "at": [2.8, 0, 2.6], "face": "hero", "expr": "smile", "do": [{ "do": "talk", "at": 0, "dur": 0.3 }, { "expr": "shock", "at": 0.35 }] }
+      },
+      "camera": { "on": ["hero", "teacher"], "shot": "full", "lens": "35mm", "from": "front-left", "move": "push", "amount": 0.14 },
+      "fx": [{ "punch": 0.12, "at": 0.32 }]
+    },
+    {
+      "set": "living_room",
+      "look": "warm-interior",
+      "lines": [{ "text": "*85mm Portrait* · SSS Skin, Iris & Hair Detail", "dur": 1.4 }],
+      "cast": {
+        "girl": { "at": [1.5, 0, -2.8], "expr": "smile", "do": [{ "do": "wave", "at": 0.1, "dur": 1.2 }, { "expr": "wink", "at": 0.7 }] }
+      },
+      "camera": { "on": "girl", "shot": "close", "lens": "85mm", "from": "front-right", "move": "push", "amount": 0.08 },
+      "fx": [{ "glint": "girl", "at": 0.72 }, { "sfx": "ding", "at": 0.72, "gain": 0.55 }]
+    },
+    {
+      "set": "park",
+      "look": "pixar-day",
+      "weather": "confetti",
+      "out": { "type": "fade", "dur": 0.3 },
+      "lines": [{ "text": "*Walk + GLB + Pond* · 25 Sets · 13 Looks", "dur": 1.9 }],
+      "cast": {
+        "hero": {
+          "at": [-1.4, 0, 5.2],
+          "expr": "excited",
+          "do": [
+            { "do": "walk", "at": 0, "to": [1.4, 0, 5.2], "dur": 1.0 },
+            { "do": "clap", "at": 1.05, "dur": 0.8, "burst": true }
+          ]
+        },
+        "girl": { "at": [4.9, 0, 4.2], "face": "hero", "expr": "happy", "do": [{ "do": "cheer", "at": 0.2, "dur": 1.6 }] },
+        "dad": { "at": [-2.8, 0, 2.2], "face": "front", "expr": "proud", "do": [{ "do": "wave", "at": 0, "dur": 1.8 }] }
+      },
+      "props": [
+        { "model": "gem_totem.glb", "at": [3.2, 0, 2.0], "height": 3.0 },
+        { "type": "dog", "at": [-0.6, 0, 3.3], "yaw": 18 }
+      ],
+      "camera": { "on": ["hero", "girl"], "shot": "wide", "lens": "35mm", "from": "front", "move": "push", "amount": 0.14 },
+      "fx": [
+        { "sparkle": "hero", "at": 1.05 },
+        { "sfx": "applause", "at": 1.05, "gain": 0.45 }
+      ]
+    }
+  ]
+}

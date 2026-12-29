@@ -1,0 +1,112 @@
+{
+  "title": "Blocky Shorts v5 Material & Lighting Validation",
+  "logline": "Visual validation covering all permanent cinematic 4K engine upgrades and Advanced Rendering Addendum features.",
+  "aspect": "16:9",
+  "fps": 24,
+  "tail": 0.0,
+  "style": {
+    "caption": { "size": 36, "y": 0.89, "anim": "pop", "stroke": 5, "color": "#ffffff", "highlight": "#ffdc1f" },
+    "progress": false
+  },
+  "cast": {
+    "hero": { "preset": "kid" },
+    "girl": { "preset": "girl" },
+    "dad": { "preset": "dad" },
+    "wizard": { "preset": "wizard" },
+    "knight": { "preset": "knight" },
+    "cop": { "preset": "cop" }
+  },
+  "shots": [
+    {
+      "set": "material_lab",
+      "look": "golden-hour",
+      "lines": [{ "text": "*material_lab (Golden Hour)* · Chrome/Rust · Cracked Boulder · SSS Flag · Caustics · Fire", "dur": 1.4 }],
+      "cast": {
+        "hero": { "spot": "fire", "expr": "excited", "do": [{ "do": "wave", "at": 0, "dur": 1.4 }] }
+      },
+      "props": [
+        { "type": "car", "at": [4.8, 0, -0.4], "yaw": -28, "weathered": true, "parked": true }
+      ],
+      "camera": { "on": ["hero"], "shot": "wide", "lens": "24mm", "from": "front", "angle": "eye", "move": "static" }
+    },
+    {
+      "set": "material_lab",
+      "look": "night",
+      "lines": [{ "text": "*Fire Illumination (Night)* · Flames, Embers, Smoke & Flickering Light", "dur": 1.4 }],
+      "cast": {
+        "knight": { "spot": "fire", "expr": "heroic", "do": [{ "do": "salute", "at": 0.1, "dur": 1.2 }] }
+      },
+      "camera": { "at": [1.4, 1.3, 2.2], "on": "knight", "shot": "full", "lens": "35mm", "from": "front-right", "angle": "eye", "move": "static" }
+    },
+    {
+      "set": "lake",
+      "look": "pixar-day",
+      "lines": [{ "text": "*Lake Reflections & Underwater Caustics* · Clipped Planar RT + Fresnel", "dur": 1.4 }],
+      "cast": {
+        "hero": { "at": [-1.05, 0.66, -5.8], "expr": "happy", "do": [{ "do": "wave", "at": 0, "dur": 1.4 }] },
+        "dad": { "at": [1.05, 0.66, -5.8], "expr": "smile" }
+      },
+      "camera": { "on": ["hero", "dad"], "shot": "wide", "lens": "24mm", "from": "front", "angle": "high", "move": "static" }
+    },
+    {
+      "set": "desert",
+      "look": "desert",
+      "weather": "dusty",
+      "lines": [{ "text": "*Dusty Desert* · Rippled Sand, Cliffs & Volumetric Dust Clouds", "dur": 1.4 }],
+      "cast": {
+        "wizard": { "spot": "center", "expr": "proud", "do": [{ "do": "point", "dir": "up", "at": 0.1, "dur": 1.2 }] }
+      },
+      "camera": { "on": "wizard", "shot": "wide", "lens": "24mm", "from": "front-left", "move": "static" }
+    },
+    {
+      "set": "city",
+      "look": "blue-hour",
+      "weather": "rain",
+      "lines": [{ "text": "*Rainy Blue-Hour City* · Wet Asphalt, Puddles, Ripples & Multi-Material Car", "dur": 1.4 }],
+      "cast": {
+        "cop": { "at": [-2.2, 0.28, 7.6], "expr": "smile", "do": [{ "do": "wave", "at": 0.1, "dur": 1.2 }] }
+      },
+      "props": [
+        { "type": "car", "at": [2.8, 0, 2.0], "yaw": -16, "weathered": true, "parked": true, "color": "#265ea8" }
+      ],
+      "camera": { "on": "cop", "shot": "wide", "lens": "24mm", "from": "front-right", "move": "static" }
+    },
+    {
+      "set": "village",
+      "look": "night",
+      "lines": [{ "text": "*Night Village* · Animated Campfire, Emissive Windows & Lanterns", "dur": 1.4 }],
+      "cast": {
+        "hero": { "at": [0.2, 0, 1.2], "expr": "excited", "do": [{ "do": "wave", "at": 0, "dur": 1.4 }] }
+      },
+      "camera": { "on": "hero", "shot": "wide", "lens": "35mm", "from": "front-right", "move": "static" }
+    },
+    {
+      "set": "forest",
+      "look": "golden-hour",
+      "sunbeams": true,
+      "lines": [{ "text": "*Detailed Forest* · Walking Character, Sunbeams & Alpha Foliage", "dur": 1.4 }],
+      "cast": {
+        "girl": { "at": [-1.8, 0, 4.4], "expr": "happy", "do": [{ "do": "walk", "at": 0, "to": [1.4, 0, 4.4], "dur": 1.4 }] }
+      },
+      "camera": { "on": "girl", "shot": "full", "lens": "35mm", "from": "front", "move": "static" }
+    },
+    {
+      "set": "mountain",
+      "look": "pixar-day",
+      "lines": [{ "text": "*Mountain Landscape* · Ridged Terrain, Snow & 4096 Shadows", "dur": 1.4 }],
+      "cast": {
+        "hero": { "spot": "trail", "expr": "excited", "do": [{ "do": "cheer", "at": 0, "dur": 1.4 }] }
+      },
+      "camera": { "on": "hero", "shot": "wide", "lens": "24mm", "from": "front", "move": "static" }
+    },
+    {
+      "set": "living_room",
+      "look": "warm-interior",
+      "lines": [{ "text": "*85mm Close-Up* · SSS Skin, Knit Fabric, Hair Sheen & Eye Detail", "dur": 1.4 }],
+      "cast": {
+        "girl": { "at": [1.5, 0, -2.8], "expr": "wink", "do": [{ "do": "wave", "at": 0.1, "dur": 1.2 }] }
+      },
+      "camera": { "on": "girl", "shot": "close", "lens": "85mm", "from": "front-right", "move": "static" }
+    }
+  ]
+}

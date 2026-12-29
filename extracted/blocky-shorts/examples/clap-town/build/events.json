@@ -1,0 +1,386 @@
+[
+ {
+  "t": 1.84,
+  "sfx": "swish",
+  "gain": 0.7,
+  "why": "punch"
+ },
+ {
+  "t": 1.88,
+  "sfx": "impact",
+  "gain": 0.56,
+  "why": "shake"
+ },
+ {
+  "t": 1.94,
+  "sfx": "clap",
+  "gain": 0.9,
+  "why": "clap"
+ },
+ {
+  "t": 2.162,
+  "sfx": "clap",
+  "gain": 0.9,
+  "why": "clap"
+ },
+ {
+  "t": 2.384,
+  "sfx": "clap",
+  "gain": 0.9,
+  "why": "clap"
+ },
+ {
+  "t": 2.75,
+  "sfx": "clap",
+  "gain": 0.9,
+  "why": "clap"
+ },
+ {
+  "t": 2.972,
+  "sfx": "clap",
+  "gain": 0.9,
+  "why": "clap"
+ },
+ {
+  "t": 3.194,
+  "sfx": "clap",
+  "gain": 0.9,
+  "why": "clap"
+ },
+ {
+  "t": 3.39,
+  "sfx": "night_hit",
+  "gain": 1,
+  "why": "mood"
+ },
+ {
+  "t": 3.417,
+  "sfx": "clap",
+  "gain": 0.9,
+  "why": "clap"
+ },
+ {
+  "t": 3.639,
+  "sfx": "clap",
+  "gain": 0.9,
+  "why": "clap"
+ },
+ {
+  "t": 3.861,
+  "sfx": "clap",
+  "gain": 0.9,
+  "why": "clap"
+ },
+ {
+  "t": 4.083,
+  "sfx": "clap",
+  "gain": 0.9,
+  "why": "clap"
+ },
+ {
+  "t": 4.306,
+  "sfx": "clap",
+  "gain": 0.9,
+  "why": "clap"
+ },
+ {
+  "t": 4.528,
+  "sfx": "clap",
+  "gain": 0.9,
+  "why": "clap"
+ },
+ {
+  "t": 4.72,
+  "sfx": "ding",
+  "gain": 1,
+  "why": "bulb"
+ },
+ {
+  "t": 4.77,
+  "sfx": "sparkle",
+  "gain": 0.8,
+  "why": "sparkle"
+ },
+ {
+  "t": 6.94,
+  "sfx": "swish",
+  "gain": 0.7,
+  "why": "punch"
+ },
+ {
+  "t": 7.02,
+  "sfx": "night_hit",
+  "gain": 1,
+  "why": "mood"
+ },
+ {
+  "t": 7.04,
+  "sfx": "clap",
+  "gain": 0.9,
+  "why": "clap"
+ },
+ {
+  "t": 7.262,
+  "sfx": "clap",
+  "gain": 0.9,
+  "why": "clap"
+ },
+ {
+  "t": 7.53,
+  "sfx": "stamp",
+  "gain": 1,
+  "why": "stamp"
+ },
+ {
+  "t": 9.34,
+  "sfx": "whoosh",
+  "gain": 1,
+  "why": "whip"
+ },
+ {
+  "t": 9.66,
+  "sfx": "clap",
+  "gain": 0.9,
+  "why": "clap"
+ },
+ {
+  "t": 9.7,
+  "sfx": "clap",
+  "gain": 0.9,
+  "why": "clap"
+ },
+ {
+  "t": 9.74,
+  "sfx": "clap",
+  "gain": 0.9,
+  "why": "clap"
+ },
+ {
+  "t": 9.81,
+  "sfx": "night_hit",
+  "gain": 1,
+  "why": "mood"
+ },
+ {
+  "t": 9.882,
+  "sfx": "clap",
+  "gain": 0.9,
+  "why": "clap"
+ },
+ {
+  "t": 9.922,
+  "sfx": "clap",
+  "gain": 0.9,
+  "why": "clap"
+ },
+ {
+  "t": 9.962,
+  "sfx": "clap",
+  "gain": 0.9,
+  "why": "clap"
+ },
+ {
+  "t": 10.104,
+  "sfx": "clap",
+  "gain": 0.9,
+  "why": "clap"
+ },
+ {
+  "t": 10.144,
+  "sfx": "clap",
+  "gain": 0.9,
+  "why": "clap"
+ },
+ {
+  "t": 10.15,
+  "sfx": "clap",
+  "gain": 0.9,
+  "why": "clap"
+ },
+ {
+  "t": 10.184,
+  "sfx": "clap",
+  "gain": 0.9,
+  "why": "clap"
+ },
+ {
+  "t": 10.327,
+  "sfx": "clap",
+  "gain": 0.9,
+  "why": "clap"
+ },
+ {
+  "t": 10.367,
+  "sfx": "clap",
+  "gain": 0.9,
+  "why": "clap"
+ },
+ {
+  "t": 10.372,
+  "sfx": "clap",
+  "gain": 0.9,
+  "why": "clap"
+ },
+ {
+  "t": 10.407,
+  "sfx": "clap",
+  "gain": 0.9,
+  "why": "clap"
+ },
+ {
+  "t": 10.549,
+  "sfx": "clap",
+  "gain": 0.9,
+  "why": "clap"
+ },
+ {
+  "t": 10.589,
+  "sfx": "clap",
+  "gain": 0.9,
+  "why": "clap"
+ },
+ {
+  "t": 10.594,
+  "sfx": "clap",
+  "gain": 0.9,
+  "why": "clap"
+ },
+ {
+  "t": 10.629,
+  "sfx": "clap",
+  "gain": 0.9,
+  "why": "clap"
+ },
+ {
+  "t": 10.64,
+  "sfx": "night_hit",
+  "gain": 1,
+  "why": "mood"
+ },
+ {
+  "t": 10.817,
+  "sfx": "clap",
+  "gain": 0.9,
+  "why": "clap"
+ },
+ {
+  "t": 11.039,
+  "sfx": "clap",
+  "gain": 0.9,
+  "why": "clap"
+ },
+ {
+  "t": 11.23,
+  "sfx": "day_chime",
+  "gain": 0.7,
+  "why": "mood"
+ },
+ {
+  "t": 11.261,
+  "sfx": "clap",
+  "gain": 0.9,
+  "why": "clap"
+ },
+ {
+  "t": 11.483,
+  "sfx": "clap",
+  "gain": 0.9,
+  "why": "clap"
+ },
+ {
+  "t": 11.706,
+  "sfx": "clap",
+  "gain": 0.9,
+  "why": "clap"
+ },
+ {
+  "t": 11.82,
+  "sfx": "night_hit",
+  "gain": 1,
+  "why": "mood"
+ },
+ {
+  "t": 11.928,
+  "sfx": "clap",
+  "gain": 0.9,
+  "why": "clap"
+ },
+ {
+  "t": 12.15,
+  "sfx": "clap",
+  "gain": 0.9,
+  "why": "clap"
+ },
+ {
+  "t": 12.372,
+  "sfx": "clap",
+  "gain": 0.9,
+  "why": "clap"
+ },
+ {
+  "t": 12.594,
+  "sfx": "clap",
+  "gain": 0.9,
+  "why": "clap"
+ },
+ {
+  "t": 12.817,
+  "sfx": "clap",
+  "gain": 0.9,
+  "why": "clap"
+ },
+ {
+  "t": 13.425,
+  "sfx": "impact",
+  "gain": 0.9,
+  "why": "slam"
+ },
+ {
+  "t": 13.5,
+  "sfx": "impact",
+  "gain": 0.84,
+  "why": "shake"
+ },
+ {
+  "t": 13.8,
+  "sfx": "impact",
+  "gain": 0.9,
+  "why": "slam"
+ },
+ {
+  "t": 13.89,
+  "sfx": "pop",
+  "gain": 1,
+  "why": "sign"
+ },
+ {
+  "t": 16.92,
+  "sfx": "applause",
+  "gain": 1,
+  "why": "crowd clap"
+ },
+ {
+  "t": 16.97,
+  "sfx": "whoosh_long",
+  "gain": 1,
+  "why": "crash"
+ },
+ {
+  "t": 17.05,
+  "sfx": "night_hit",
+  "gain": 1,
+  "why": "mood"
+ },
+ {
+  "t": 17.34,
+  "sfx": "impact",
+  "gain": 0.8,
+  "why": "crash"
+ },
+ {
+  "t": 17.45,
+  "sfx": "sparkle",
+  "gain": 0.8,
+  "why": "glint"
+ }
+]

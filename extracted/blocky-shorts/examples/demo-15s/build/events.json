@@ -1,0 +1,152 @@
+[
+ {
+  "t": 0,
+  "sfx": "day_chime",
+  "gain": 0.6,
+  "why": "sfx"
+ },
+ {
+  "t": 1.3,
+  "sfx": "whoosh",
+  "gain": 0.45,
+  "why": "sfx"
+ },
+ {
+  "t": 1.4,
+  "sfx": "sparkle",
+  "gain": 0.55,
+  "why": "sfx"
+ },
+ {
+  "t": 2.6,
+  "sfx": "whoosh",
+  "gain": 0.4,
+  "why": "sfx"
+ },
+ {
+  "t": 3.9,
+  "sfx": "swish",
+  "gain": 0.45,
+  "why": "sfx"
+ },
+ {
+  "t": 5.2,
+  "sfx": "night_hit",
+  "gain": 0.55,
+  "why": "sfx"
+ },
+ {
+  "t": 5.55,
+  "sfx": "sparkle",
+  "gain": 0.8,
+  "why": "sparkle"
+ },
+ {
+  "t": 6.5,
+  "sfx": "whoosh",
+  "gain": 0.4,
+  "why": "sfx"
+ },
+ {
+  "t": 6.65,
+  "sfx": "boing",
+  "gain": 0.55,
+  "why": "sfx"
+ },
+ {
+  "t": 6.65,
+  "sfx": "boing",
+  "gain": 0.8,
+  "why": "jump"
+ },
+ {
+  "t": 7.8,
+  "sfx": "swish",
+  "gain": 0.45,
+  "why": "sfx"
+ },
+ {
+  "t": 9.1,
+  "sfx": "whoosh",
+  "gain": 0.45,
+  "why": "sfx"
+ },
+ {
+  "t": 10.72,
+  "sfx": "swish",
+  "gain": 0.7,
+  "why": "punch"
+ },
+ {
+  "t": 10.8,
+  "sfx": "clap",
+  "gain": 0.9,
+  "why": "clap"
+ },
+ {
+  "t": 11.022,
+  "sfx": "clap",
+  "gain": 0.9,
+  "why": "clap"
+ },
+ {
+  "t": 11.244,
+  "sfx": "clap",
+  "gain": 0.9,
+  "why": "clap"
+ },
+ {
+  "t": 11.467,
+  "sfx": "clap",
+  "gain": 0.9,
+  "why": "clap"
+ },
+ {
+  "t": 12.42,
+  "sfx": "sparkle",
+  "gain": 0.8,
+  "why": "glint"
+ },
+ {
+  "t": 12.42,
+  "sfx": "ding",
+  "gain": 0.55,
+  "why": "sfx"
+ },
+ {
+  "t": 14.15,
+  "sfx": "sparkle",
+  "gain": 0.8,
+  "why": "sparkle"
+ },
+ {
+  "t": 14.15,
+  "sfx": "applause",
+  "gain": 0.45,
+  "why": "sfx"
+ },
+ {
+  "t": 14.25,
+  "sfx": "clap",
+  "gain": 0.9,
+  "why": "clap"
+ },
+ {
+  "t": 14.472,
+  "sfx": "clap",
+  "gain": 0.9,
+  "why": "clap"
+ },
+ {
+  "t": 14.694,
+  "sfx": "clap",
+  "gain": 0.9,
+  "why": "clap"
+ },
+ {
+  "t": 14.917,
+  "sfx": "clap",
+  "gain": 0.9,
+  "why": "clap"
+ }
+]

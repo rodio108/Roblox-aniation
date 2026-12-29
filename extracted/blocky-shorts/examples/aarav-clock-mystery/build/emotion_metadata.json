@@ -1,0 +1,190 @@
+{
+  "title": "Ek Minute Ka Niyam — Aarav",
+  "version": 6,
+  "logline": "A boy named Aarav is trapped inside a classroom where water rises every minute until he stops the wall clock — only to find a giant clock still ticking outside.",
+  "language": "hi",
+  "wordCount": 93,
+  "totalPauseSec": 1.6,
+  "lines": [
+    {
+      "index": 0,
+      "shot": 0,
+      "tagged": "[mysterious] एक क्लासरूम। एक बंद दरवाज़ा। और एक अजीब नियम।",
+      "spoken": "एक क्लासरूम। एक बंद दरवाज़ा। और एक अजीब नियम।",
+      "emotionTags": [
+        "mysterious"
+      ],
+      "pauseTags": [],
+      "explicitEmotion": "mysterious",
+      "pauseAfter": 0
+    },
+    {
+      "index": 1,
+      "shot": 1,
+      "tagged": "[whispers] हर एक मिनट में पानी ऊपर चढ़ेगा।",
+      "spoken": "हर एक मिनट में पानी ऊपर चढ़ेगा।",
+      "emotionTags": [
+        "whispers"
+      ],
+      "pauseTags": [],
+      "explicitEmotion": "whispers",
+      "pauseAfter": 0
+    },
+    {
+      "index": 2,
+      "shot": 2,
+      "tagged": "[curious] आरव को लगा ये मज़ाक है...",
+      "spoken": "आरव को लगा ये मज़ाक है...",
+      "emotionTags": [
+        "curious"
+      ],
+      "pauseTags": [],
+      "explicitEmotion": "curious",
+      "pauseAfter": 0
+    },
+    {
+      "index": 3,
+      "shot": 3,
+      "tagged": "[gasps] तभी उसके जूते भीग गए।",
+      "spoken": "तभी उसके जूते भीग गए।",
+      "emotionTags": [
+        "gasps"
+      ],
+      "pauseTags": [],
+      "explicitEmotion": "gasps",
+      "pauseAfter": 0
+    },
+    {
+      "index": 4,
+      "shot": 4,
+      "tagged": "[excited] पहला मिनट!",
+      "spoken": "पहला मिनट!",
+      "emotionTags": [
+        "excited"
+      ],
+      "pauseTags": [],
+      "explicitEmotion": "excited",
+      "pauseAfter": 0
+    },
+    {
+      "index": 5,
+      "shot": 5,
+      "tagged": "[nervously] आरव भागकर दरवाज़े पर पहुँचा। दरवाज़ा हिला तक नहीं।",
+      "spoken": "आरव भागकर दरवाज़े पर पहुँचा। दरवाज़ा हिला तक नहीं।",
+      "emotionTags": [
+        "nervously"
+      ],
+      "pauseTags": [],
+      "explicitEmotion": "nervously",
+      "pauseAfter": 0
+    },
+    {
+      "index": 6,
+      "shot": 6,
+      "tagged": "[panicked] दूसरा मिनट! पानी घुटनों तक आ गया।",
+      "spoken": "दूसरा मिनट! पानी घुटनों तक आ गया।",
+      "emotionTags": [
+        "panicked"
+      ],
+      "pauseTags": [],
+      "explicitEmotion": "panicked",
+      "pauseAfter": 0
+    },
+    {
+      "index": 7,
+      "shot": 7,
+      "tagged": "[short pause] [whispers] तभी उसे एक आवाज़ सुनाई दी।",
+      "spoken": "तभी उसे एक आवाज़ सुनाई दी।",
+      "emotionTags": [
+        "whispers"
+      ],
+      "pauseTags": [
+        {
+          "tag": "short pause",
+          "dur": 0.45,
+          "offset": 0
+        }
+      ],
+      "explicitEmotion": "whispers",
+      "pauseAfter": 0
+    },
+    {
+      "index": 8,
+      "shot": 8,
+      "tagged": "[ominously] टिक... टिक... टिक।",
+      "spoken": "टिक... टिक... टिक।",
+      "emotionTags": [
+        "ominously"
+      ],
+      "pauseTags": [],
+      "explicitEmotion": "ominously",
+      "pauseAfter": 0
+    },
+    {
+      "index": 9,
+      "shot": 9,
+      "tagged": "[realizing] दीवार की घड़ी! पानी उसी के साथ बढ़ रहा था।",
+      "spoken": "दीवार की घड़ी! पानी उसी के साथ बढ़ रहा था।",
+      "emotionTags": [
+        "realizing"
+      ],
+      "pauseTags": [],
+      "explicitEmotion": "realizing",
+      "pauseAfter": 0
+    },
+    {
+      "index": 10,
+      "shot": 10,
+      "tagged": "[urgently] सिर्फ दस सेकंड बचे थे।",
+      "spoken": "सिर्फ दस सेकंड बचे थे।",
+      "emotionTags": [
+        "urgently"
+      ],
+      "pauseTags": [],
+      "explicitEmotion": "urgently",
+      "pauseAfter": 0
+    },
+    {
+      "index": 11,
+      "shot": 11,
+      "tagged": "[excited] आरव ने छलाँग लगाई और घड़ी की बैटरी निकाल दी।",
+      "spoken": "आरव ने छलाँग लगाई और घड़ी की बैटरी निकाल दी।",
+      "emotionTags": [
+        "excited"
+      ],
+      "pauseTags": [],
+      "explicitEmotion": "excited",
+      "pauseAfter": 0
+    },
+    {
+      "index": 12,
+      "shot": 12,
+      "tagged": "[long pause] [relieved] पानी रुक गया।",
+      "spoken": "पानी रुक गया।",
+      "emotionTags": [
+        "relieved"
+      ],
+      "pauseTags": [
+        {
+          "tag": "long pause",
+          "dur": 1.15,
+          "offset": 0
+        }
+      ],
+      "explicitEmotion": "relieved",
+      "pauseAfter": 0
+    },
+    {
+      "index": 13,
+      "shot": 13,
+      "tagged": "[whispers] लेकिन बाहर एक बहुत बड़ी घड़ी अभी भी चल रही थी।",
+      "spoken": "लेकिन बाहर एक बहुत बड़ी घड़ी अभी भी चल रही थी।",
+      "emotionTags": [
+        "whispers"
+      ],
+      "pauseTags": [],
+      "explicitEmotion": "whispers",
+      "pauseAfter": 0
+    }
+  ]
+}
